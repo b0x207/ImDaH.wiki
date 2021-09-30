@@ -3,3 +3,4 @@
 [Docs](Docs)
 ***
 [Getting Started](<Getting Started>)
+[The JPEG Worker](<>)
