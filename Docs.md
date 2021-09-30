@@ -4,6 +4,6 @@
 
 | Page |
 |------|
-|Getting Started|
+|[Getting Started](<Getting Started>)|
 | JPEG Worker |
 | PNG Worker |
