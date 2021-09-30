@@ -1,5 +1,10 @@
 # The ImDaH Wiki!
 
+## Notices
+
+## Language Support
+The library as of [Beta 1.0](<https://github.com/https123456789/ImDaH/releases/tag/Beta>) only supports Python.
+
 ## [Docs](Docs)
 
 ## [Getting Started](<Getting Started>)
