@@ -2,7 +2,7 @@
 
 ## [Docs](Docs)
 
-## Getting Started
+## [Getting Started](Getting Started)
 
 ## Contributors
 
