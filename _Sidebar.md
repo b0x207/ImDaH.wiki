@@ -2,5 +2,5 @@
 ***
 [Docs](Docs)
 ***
-[Getting Started](<Getting Started>)
-[The JPEG Worker](<>)
+[Getting Started](<Getting Started>)  
+[The JPEG Worker](<The JPEG Worker>)
