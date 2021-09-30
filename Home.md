@@ -1,6 +1,6 @@
 # The ImDaH Wiki!
 
-## Docs
+## [Docs](Docs)
 
 ## Getting Started
 
