@@ -1,6 +1,6 @@
-[Home](Home)
+# [Home](Home)
 ***
-[Docs](Docs)
+# [Docs](Docs)
 ***
 [Getting Started](<Getting Started>)  
 [The JPEG Worker](<The JPEG Worker>)
